@@ -1,0 +1,10 @@
+{
+  "name": "winterlight",
+  "version": "1.0.0",
+  "private": true,
+  "description": "冬夜来信 · Interactive particle Christmas cards with photos, letters and hand gestures",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node server.mjs", "test": "node test.mjs" }
+}

@@ -1,0 +1,13 @@
+winterlight-data/
+node_modules/
+.env*
+*.log
+*.sqlite*
+*.pem
+*.key
+*.pfx
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
